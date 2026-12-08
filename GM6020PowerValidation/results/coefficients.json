@@ -1,0 +1,148 @@
+{
+  "source_counts": {
+    "1.csv": {
+      "raw": 1741,
+      "duplicate": 0,
+      "valid_12v": 254,
+      "valid_24v": 0
+    },
+    "2.csv": {
+      "raw": 686,
+      "duplicate": 0,
+      "valid_12v": 163,
+      "valid_24v": 0
+    },
+    "3.csv": {
+      "raw": 979,
+      "duplicate": 0,
+      "valid_12v": 207,
+      "valid_24v": 0
+    },
+    "5-15.csv": {
+      "raw": 5047,
+      "duplicate": 0,
+      "valid_12v": 546,
+      "valid_24v": 0
+    },
+    "5-20.csv": {
+      "raw": 6474,
+      "duplicate": 5047,
+      "valid_12v": 570,
+      "valid_24v": 0
+    },
+    "5-30.csv": {
+      "raw": 1802,
+      "duplicate": 0,
+      "valid_12v": 867,
+      "valid_24v": 0
+    },
+    "5-60.csv": {
+      "raw": 2044,
+      "duplicate": 0,
+      "valid_12v": 671,
+      "valid_24v": 0
+    },
+    "6.csv": {
+      "raw": 10297,
+      "duplicate": 1802,
+      "valid_12v": 4674,
+      "valid_24v": 0
+    },
+    "7.csv": {
+      "raw": 10251,
+      "duplicate": 0,
+      "valid_12v": 0,
+      "valid_24v": 3014
+    },
+    "8.csv": {
+      "raw": 11349,
+      "duplicate": 10251,
+      "valid_12v": 0,
+      "valid_24v": 668
+    },
+    "9.csv": {
+      "raw": 12577,
+      "duplicate": 11349,
+      "valid_12v": 0,
+      "valid_24v": 513
+    }
+  },
+  "old_fixed_coefficients": {
+    "1": -0.2894662352677685,
+    "abs(n)": 0.5759761434597627,
+    "i^2": 0.21492232587136714,
+    "n*i": 1.278663258875081
+  },
+  "old_original_training_windows": 60,
+  "old_original_training_rows": 976,
+  "old_original_reproduced_coefficients": {
+    "1": -0.2894662352677685,
+    "abs(n)": 0.5759761434597628,
+    "i^2": 0.21492232587136714,
+    "n*i": 1.278663258875081
+  },
+  "old_same_data_coefficients": {
+    "1": 0.7755780956371326,
+    "abs(n)": 0.47356728613192295,
+    "i^2": 0.20975521092592092,
+    "n*i": 1.1786023861560557
+  },
+  "new_coefficients": {
+    "1": 0.3277156858283943,
+    "abs(n)": 0.513440508479873,
+    "i^2": -0.2499977165996975,
+    "n*i": -1.5330329393382884,
+    "(Vin/24)*u*i": 9.022941362363927,
+    "rail_is_24V": 0.455324865187145
+  },
+  "scaled_condition_number": {
+    "old_same_data": 6.0404154046925544,
+    "new": 48.19559953464851
+  },
+  "sample_ranges": {
+    "12": {
+      "actual_rpm": [
+        0.0,
+        161.0
+      ],
+      "torque_current_raw": [
+        756.0,
+        9869.0
+      ],
+      "bus_voltage_v": [
+        11.5,
+        12.49
+      ],
+      "voltage_command_raw": [
+        8797.0,
+        25000.0
+      ],
+      "measured_w": [
+        2.864,
+        20.094
+      ]
+    },
+    "24": {
+      "actual_rpm": [
+        0.0,
+        312.0
+      ],
+      "torque_current_raw": [
+        330.0,
+        14742.0
+      ],
+      "bus_voltage_v": [
+        22.9,
+        23.76
+      ],
+      "voltage_command_raw": [
+        6425.0,
+        25000.0
+      ],
+      "measured_w": [
+        5.357,
+        48.09
+      ]
+    }
+  }
+}
